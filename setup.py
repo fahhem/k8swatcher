@@ -5,7 +5,7 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="k8swatcher",
-    version="__VERSION_HERE__",
+    version="0.0.5",
     author="bitsofinfo",
     author_email="bitsofinfo.g@gmail.com",
     description="Library for watching kubernetes events",
